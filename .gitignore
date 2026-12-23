@@ -1,0 +1,27 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Node and TypeScript build output
+node_modules/
+dist/
+*.tsbuildinfo
+.vite/
+
+# Browser automation state (keep output/playwright screenshots tracked)
+.playwright-cli/
+.playwright-mcp/
+output/playwright/*.log
+output/runtime/
+
+# Production acceptance evidence can contain identifiers, URLs, and operational metadata.
+production-evidence/
