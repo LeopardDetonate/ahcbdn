@@ -1,6 +1,6 @@
 # free signals: https://194-242-56-10.sslip.io/m/gh
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=84.2.1"]
 build-backend = "setuptools.build_meta"
 
 [project]
